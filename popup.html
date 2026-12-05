@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reddit Media Downloader</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <h1>Reddit Downloader</h1>
+      </div>
+      <span class="badge">Video • Photo • RedGIFs</span>
+    </header>
+
+    <section class="card">
+      <label for="urlInput" class="label">Reddit Post or RedGIFs URL</label>
+      <div class="input-row">
+        <input
+          type="url"
+          id="urlInput"
+          placeholder="https://www.reddit.com/r/..."
+          autocomplete="off"
+        />
+      </div>
+      <button id="downloadBtn" class="primary-btn">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+          <polyline points="7 10 12 15 17 10" />
+          <line x1="12" y1="15" x2="12" y2="3" />
+        </svg>
+        <span>Download Media</span>
+      </button>
+      <div id="statusBox" class="status hidden"></div>
+    </section>
+
+    <section class="options">
+      <label class="toggle">
+        <input type="checkbox" id="subfolderToggle" checked />
+        <span>Save in <code>reddit_downloads/</code> subfolder</span>
+      </label>
+    </section>
+
+    <footer class="footer">
+      <span>Click the Download button directly on any Reddit post, or paste a link above.</span>
+    </footer>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

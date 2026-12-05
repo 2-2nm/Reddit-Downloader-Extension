@@ -1,0 +1,62 @@
+.rmd-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  margin-left: 4px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 69, 0, 0.25);
+  background: rgba(255, 69, 0, 0.08);
+  color: #ff4500;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+  vertical-align: middle;
+  z-index: 10;
+}
+
+.rmd-download-btn:hover {
+  background: rgba(255, 69, 0, 0.18);
+  border-color: rgba(255, 69, 0, 0.5);
+}
+
+.rmd-download-btn:active {
+  transform: scale(0.97);
+}
+
+.rmd-download-btn.rmd-loading {
+  opacity: 0.75;
+  cursor: wait;
+}
+
+.rmd-download-btn.rmd-success {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.45);
+  color: #10b981;
+}
+
+.rmd-download-btn.rmd-error {
+  background: rgba(239, 68, 68, 0.14);
+  border-color: rgba(239, 68, 68, 0.45);
+  color: #ef4444;
+}
+
+.rmd-download-btn svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+/* Old Reddit compact alignment */
+.thing .flat-list.buttons li.rmd-old-li {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.thing .flat-list.buttons .rmd-download-btn {
+  padding: 2px 8px;
+  font-size: 11px;
+}
