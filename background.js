@@ -273,9 +273,9 @@ async function handleDownloadRequest(inputUrl) {
       const cleanUrl = rawUrl.replace(/&amp;/g, '&');
       const mimeExt = meta.m ? meta.m.split('/')[1] : null;
       const ext = mimeExt === 'jpeg' ? 'jpg' : (mimeExt || getExtensionFromUrl(cleanUrl, 'jpg'));
-      const indexStr = String(i + 1).padStart(2, '0');
+      const index = downloaded + 1;
 
-      await downloadUrl(cleanUrl, `${prefix}${baseName}/${indexStr}.${ext}`);
+      await downloadUrl(cleanUrl, `${prefix}${baseName}_${index}.${ext}`);
       downloaded++;
     }
 
